@@ -1,5 +1,31 @@
 # Changelog
 
+## [26.0.0](https://github.com/puppeteer/puppeteer/compare/puppeteer-core-v25.19.0...puppeteer-core-v26.0.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* expose tab and prerender targets ([#15753](https://github.com/puppeteer/puppeteer/issues/15753))
+
+### 🎉 Features
+
+* add Target.isUnloaded() for unloaded tabs ([#15783](https://github.com/puppeteer/puppeteer/issues/15783)) ([c6b37f5](https://github.com/puppeteer/puppeteer/commit/c6b37f5a7358ee1a472804cece2c4c901e96a63d))
+* expose tab and prerender targets ([#15753](https://github.com/puppeteer/puppeteer/issues/15753)) ([124bda1](https://github.com/puppeteer/puppeteer/commit/124bda12e3b533b2a01cd1abdbd611d2becdb05c))
+
+
+### 🛠️ Fixes
+
+* **accessibility:** include role=presentation iframes in snapshots ([#15901](https://github.com/puppeteer/puppeteer/issues/15901)) ([4db8438](https://github.com/puppeteer/puppeteer/commit/4db843859cc4f83a86631df356df5c8ddaeacf97))
+* **pdf:** restore the default background when PDF generation fails ([#15894](https://github.com/puppeteer/puppeteer/issues/15894)) ([98faaac](https://github.com/puppeteer/puppeteer/commit/98faaaceef4f9992d3694eaf6b341e36e330343b))
+* **webdriver:** reject an exposed function call if its result cannot be serialized ([#15885](https://github.com/puppeteer/puppeteer/issues/15885)) ([d1ab44e](https://github.com/puppeteer/puppeteer/commit/d1ab44e96472b4d1b92b7f2209ad6e9c432d7a4b))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @puppeteer/browsers bumped from 3.3.0 to 3.3.1
+
 ## [25.19.0](https://github.com/puppeteer/puppeteer/compare/puppeteer-core-v25.18.1...puppeteer-core-v25.19.0) (2026-11-25)
 
 
